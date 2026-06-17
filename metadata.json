@@ -1,0 +1,6 @@
+{
+  "name": "Slam Dunk",
+  "description": "A premium, ultra-modern basketball e-commerce landing page with a dark luxury aesthetic, cinematic typography, and floating 3D ball animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
